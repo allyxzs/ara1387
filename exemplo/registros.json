@@ -1,0 +1,49 @@
+{
+  "records": [
+    {
+      "name": "Council minutes 1742",
+      "city": "Ouro Preto",
+      "type": "minutes",
+      "year": 1742,
+      "condition": 38,
+      "copies": 1,
+      "metadata": 55
+    },
+    {
+      "name": "Harbor customs ledger",
+      "city": "Paraty",
+      "type": "ledger",
+      "year": 1820,
+      "condition": 64,
+      "copies": 2,
+      "metadata": 80
+    },
+    {
+      "name": "Cathedral baptism book",
+      "city": "Olinda",
+      "type": "register",
+      "year": 1690,
+      "condition": 25,
+      "copies": 0,
+      "metadata": 40
+    },
+    {
+      "name": "Tram line photographs",
+      "city": "Santos",
+      "type": "photos",
+      "year": 1912,
+      "condition": 82,
+      "copies": 4,
+      "metadata": 92
+    },
+    {
+      "name": "Market hall blueprints",
+      "city": "Belém",
+      "type": "blueprints",
+      "year": 1901,
+      "condition": 57,
+      "copies": 1,
+      "metadata": 68
+    }
+  ]
+}
